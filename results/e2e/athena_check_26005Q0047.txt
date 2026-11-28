@@ -1,0 +1,8 @@
+## eggd_athena job-JG5KP004YjyzpfQzp26kVGBf
+  PASS  1. athena reports 8486 of 8486 exons and 576 of 576 transcripts
+  PASS  2. exon_stats rows labelled exactly as the BED (chrom, start, end, gene, transcript, exon)
+        chrom	exon_start	exon_end	gene	tx	exon	min	mean	max
+        5	1295133	1295136	TERT	NM_198253.3	HotSpotPromoter1	1100	1112.33	1125
+        5	1295111	1295114	TERT	NM_198253.3	HotSpotPromoter2	1126	1150.67	1165
+  PASS  3. both TERT HotSpotPromoter rows reported with coverage
+  -- 3 passed, 0 failed
